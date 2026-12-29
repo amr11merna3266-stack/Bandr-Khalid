@@ -1,0 +1,7 @@
+VERCEL QUICK DEPLOY
+1) Create a GitHub repository (e.g. bandr-khalid-portfolio).
+2) Upload the complete contents of this folder, not the ZIP file itself.
+3) In Vercel choose Add New -> Project and import the repository.
+4) Keep Framework Preset as Other.
+5) Deploy. No build command is needed for this static website.
+6) After deployment, test Arabic/English toggle, WhatsApp, email and CV download.
